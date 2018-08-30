@@ -3,6 +3,10 @@ This is a page were we can collect and colab random idea to help improve our new
 
 Potato 
 3D model of potato
+Upgrade shop?
+Possible currency
+P-Coins? (potato Coins)
+Potatoz 
 
 Button
 
