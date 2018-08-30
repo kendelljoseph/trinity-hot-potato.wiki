@@ -1,2 +1,1 @@
-
-
+Menu Screen will have Credits button, title of the game, play button settings, and shop.
