@@ -13,3 +13,5 @@ Program used on: GitHub
 Copyright
 
 ROUGH DRAFT
+
+Written by James Kuo
