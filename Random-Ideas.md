@@ -10,10 +10,10 @@ _Potatoz _
 
 1. * Button
 
-1. * Button to pass the potato moves around
+ * Button to pass the potato moves around
 1. * Button can duplicate
 
-1. * Devices
+* Devices
 
 Should it be on Mobile or Computer?
 Computer is harder
