@@ -1,1 +1,0 @@
-Also add store, coin system, skins, maybe powerupps
