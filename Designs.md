@@ -1,4 +1,4 @@
-# Designs that we can do for our Hot Potato Game:
+# Designs that we can do for our Hot Potato Game
 * Play button
 * Settings button 
 * Intro 
