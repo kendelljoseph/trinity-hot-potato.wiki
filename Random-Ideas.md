@@ -1,4 +1,4 @@
-This is a page were we can collect and colab random idea to help improve our new game. You can create new topics, and more ideas. Please add on.
+**This is a page were we can collect and** colab random idea to help improve our new game. You can create new topics, and more ideas. Please add on.
 
 
 Potato 
@@ -6,14 +6,14 @@ Potato
 Upgrade shop?
 Possible currency
 P-Coins? (potato Coins)
-Potatoz 
+_Potatoz _
 
-Button
+1. * Button
 
-Button to pass the potato moves around
-Button can duplicate
+1. * Button to pass the potato moves around
+1. * Button can duplicate
 
-Devices
+1. * Devices
 
 Should it be on Mobile or Computer?
 Computer is harder
